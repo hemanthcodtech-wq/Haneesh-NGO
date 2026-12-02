@@ -5,9 +5,13 @@ Allow: /
 Disallow: /admin
 Disallow: /admin/
 Disallow: /admin/login
+Disallow: /member
 Disallow: /member/
+Disallow: /volunteer-portal
 Disallow: /volunteer-portal/
+Disallow: /coordinator-portal
 Disallow: /coordinator-portal/
+Disallow: /coordinator/login
 
 # Sitemap location
-Sitemap: https://www.hindusuraksha.in/sitemap.xml
+Sitemap: https://haneesh-ngo-nine.vercel.app/sitemap.xml

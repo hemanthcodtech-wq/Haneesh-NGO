@@ -2,122 +2,170 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
-    <loc>https://www.hindusuraksha.in/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- About Us -->
+  <!-- About Us & Leadership -->
   <url>
-    <loc>https://www.hindusuraksha.in/about</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
-  <!-- Welfare Programs -->
   <url>
-    <loc>https://www.hindusuraksha.in/programs</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about/leadership</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Causes & Welfare Programs -->
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/causes</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/programs</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Campaigns -->
   <url>
-    <loc>https://www.hindusuraksha.in/campaigns</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/campaigns</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Donate & ₹50 Membership -->
+  <!-- Donate -->
   <url>
-    <loc>https://www.hindusuraksha.in/donate</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/donate</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
-  <!-- Volunteer Registration -->
+  <!-- Volunteer -->
   <url>
-    <loc>https://www.hindusuraksha.in/volunteer</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/volunteer</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/volunteer/overview</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/volunteer/updates</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Testimonials -->
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/testimonials</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 
   <!-- Teams -->
   <url>
-    <loc>https://www.hindusuraksha.in/teams</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/teams</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
 
   <!-- Support Us -->
   <url>
-    <loc>https://www.hindusuraksha.in/support-us</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/support-us</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Events & News -->
   <url>
-    <loc>https://www.hindusuraksha.in/events</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/events</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Gallery & Media -->
+  <!-- Gallery, Videos, Achievements & Resources -->
   <url>
-    <loc>https://www.hindusuraksha.in/gallery</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/gallery</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/youtube</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/achievements</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://haneesh-ngo-nine.vercel.app/resources</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- Resources -->
+  <!-- FAQ & Contact Us -->
   <url>
-    <loc>https://www.hindusuraksha.in/resources</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/faq</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-
-  <!-- Contact Us -->
   <url>
-    <loc>https://www.hindusuraksha.in/contact</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/contact</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
 
   <!-- Policy Pages -->
   <url>
-    <loc>https://www.hindusuraksha.in/about/terms</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about/terms</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.hindusuraksha.in/about/privacy</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about/privacy</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.hindusuraksha.in/about/refund</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about/refund</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://www.hindusuraksha.in/about/disclaimer</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://haneesh-ngo-nine.vercel.app/about/disclaimer</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

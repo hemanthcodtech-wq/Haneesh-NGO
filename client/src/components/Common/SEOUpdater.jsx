@@ -1,41 +1,56 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
 
-const SITE_URL = "https://www.hanishcharity.org"
-const DEFAULT_TITLE = "Hanish Charity Foundation | Empowering Lives. Nurturing Hope. Serving Humanity."
-const DEFAULT_DESC = "Hanish Charity Foundation is a community-driven initiative dedicated to protecting our humanitarian mission, supporting underprivileged underprivileged families, educating orphaned children, providing free meals and healthcare assistance."
+const SITE_URL = "https://haneesh-ngo-nine.vercel.app"
+const DEFAULT_TITLE = "Hanish Charity Foundation | Humanity First. Compassion Always."
+const DEFAULT_DESC = "Hanish Charity Foundation is a compassionate non-profit organization dedicated to supporting underprivileged families, educating children, providing free meals, and healthcare assistance."
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-community.png`
 
 const ROUTE_SEO = {
   "/": {
-    title: "Hanish Charity Foundation | A Strong Support System for Every Underprivileged Family",
-    description: "United for Community Protection. Committed to Community Welfare. Join our ₹50 membership program, support underprivileged families, and protect our humanitarian mission.",
-    keywords: "Hanish Charity Foundation, Community Welfare, ₹50 Membership, Empowering Underprivileged Families, Orphan Education, Annadanam, Free Meals, Local Community Support India",
+    title: "Hanish Charity Foundation | Together, We Can Make a Difference.",
+    description: "Every act of kindness has the power to change a life. Support education, healthcare, food security, and community welfare with Hanish Charity Foundation.",
+    keywords: "Hanish Charity Foundation, NGO Hyderabad, Community Welfare, Education Support, Food Distribution, Healthcare Aid, Donate Online",
   },
   "/about": {
-    title: "About Us | Hanish Charity Foundation - Mission, Vision & Dharma Protection",
-    description: "Learn about Hanish Charity Foundation's purpose, vision, transparent governance, humanitarian aid, healthcare, child education, and grassroots community support network.",
-    keywords: "About Hanish Charity Foundation, Community Care & Protection, Hindu NGO India, Hindu Charitable Trust, Cultural Preservation",
+    title: "About Us | Hanish Charity Foundation - Mission, Vision & Leadership",
+    description: "Learn about Hanish Charity Foundation's purpose, vision, transparent governance, humanitarian aid, healthcare, child education, and grassroots community support.",
+    keywords: "About Hanish Charity Foundation, Charitable Trust Hyderabad, NGO India, Humanitarian Aid, Founders",
+  },
+  "/about/leadership": {
+    title: "Leadership & Founders | Hanish Charity Foundation",
+    description: "Meet the founders and leadership team guiding Hanish Charity Foundation's humanitarian initiatives.",
+    keywords: "Hanish Charity Foundation Leadership, Nenavath Madan, Nenavath Swaroopa, Founders",
+  },
+  "/causes": {
+    title: "Our Causes | Education, Healthcare & Community Care - Hanish Charity Foundation",
+    description: "Explore the key humanitarian causes championed by Hanish Charity Foundation across education, healthcare, nutrition, and social welfare.",
+    keywords: "Charity Causes, Child Education, Healthcare Aid, Food Security, Community Support",
   },
   "/programs": {
     title: "Our Welfare Programs | Education, Healthcare & Food Support - Hanish Charity Foundation",
-    description: "Explore our 4 major welfare initiatives: Child Education Assistance, Healthcare & Emergency Medical Aid, Food & Nutrition Drives, and Family Financial Support.",
-    keywords: "Community Welfare Programs, Orphan Education Sponsorship, Free Medical Camp, Annadanam Food Drives, Underprivileged Family Financial Assistance",
+    description: "Explore our welfare initiatives: Child Education Assistance, Healthcare & Emergency Medical Aid, Food & Nutrition Drives, and Family Financial Support.",
+    keywords: "Community Welfare Programs, Education Sponsorship, Free Medical Camp, Food Drives, Family Assistance",
   },
   "/campaigns": {
-    title: "Active Campaigns & Seva Drives | Hanish Charity Foundation",
-    description: "Participate in grassroots campaigns, child sponsorship drives, Annadanam, and cultural preservation initiatives across India.",
-    keywords: "Hanish Charity Foundation Campaigns, Donate for Children, Seva Campaigns, Hindu Charity Drives",
+    title: "Active Campaigns & Drives | Hanish Charity Foundation",
+    description: "Participate in grassroots campaigns, child sponsorship drives, food distribution, and community welfare initiatives across India.",
+    keywords: "Hanish Charity Foundation Campaigns, Donate for Children, Charity Drives, Fundraising",
+  },
+  "/testimonials": {
+    title: "Testimonials & Impact Stories | Hanish Charity Foundation",
+    description: "Read stories and testimonials from beneficiaries, donors, and volunteers impacted by Hanish Charity Foundation.",
+    keywords: "Hanish Charity Foundation Testimonials, Impact Stories, Community Feedback",
   },
   "/donate": {
-    title: "Donate & Membership Registration (₹50) | Hanish Charity Foundation",
-    description: "Join Hanish Charity Foundation with an affordable ₹50 membership or donate to sponsor a child's education, healthcare, and family food kits.",
-    keywords: "Donate Hanish Charity Foundation, ₹50 Foundation Membership, Sponsor a Child, Support Poor Underprivileged Family, Seva Contribution Online",
+    title: "Donate & Support | Hanish Charity Foundation",
+    description: "Support Hanish Charity Foundation with a direct contribution or bank transfer to sponsor education, healthcare, and family food kits.",
+    keywords: "Donate Hanish Charity Foundation, Sponsor a Child, Support Families, Online Donation India",
   },
   "/volunteer": {
-    title: "Become a Volunteer Sevak | Join Hanish Charity Foundation Movement",
-    description: "Dedicate your skills, time, and heart to community welfare, food distribution drives, education mentoring, and cultural awareness.",
-    keywords: "Hanish Charity Foundation Volunteer, Sevak Registration, Volunteer in India, Community Seva, Volunteer with Hindu Trust",
+    title: "Become a Volunteer | Join Hanish Charity Foundation",
+    description: "Dedicate your skills, time, and heart to community welfare, food distribution drives, education mentoring, and social outreach.",
+    keywords: "Hanish Charity Foundation Volunteer, Volunteer Registration, Volunteer in Hyderabad, Community Service",
   },
   "/teams": {
     title: "Our People & Leadership | Hanish Charity Foundation",
