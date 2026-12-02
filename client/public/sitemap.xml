@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Homepage -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/</loc>
+    <loc>https://hanishcharityfoundation.in/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -10,13 +10,13 @@
 
   <!-- About Us & Leadership -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about</loc>
+    <loc>https://hanishcharityfoundation.in/about</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about/leadership</loc>
+    <loc>https://hanishcharityfoundation.in/about/leadership</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -24,13 +24,13 @@
 
   <!-- Causes & Welfare Programs -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/causes</loc>
+    <loc>https://hanishcharityfoundation.in/causes</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/programs</loc>
+    <loc>https://hanishcharityfoundation.in/programs</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -38,7 +38,7 @@
 
   <!-- Campaigns -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/campaigns</loc>
+    <loc>https://hanishcharityfoundation.in/campaigns</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -46,7 +46,7 @@
 
   <!-- Donate -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/donate</loc>
+    <loc>https://hanishcharityfoundation.in/donate</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -54,19 +54,19 @@
 
   <!-- Volunteer -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/volunteer</loc>
+    <loc>https://hanishcharityfoundation.in/volunteer</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/volunteer/overview</loc>
+    <loc>https://hanishcharityfoundation.in/volunteer/overview</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/volunteer/updates</loc>
+    <loc>https://hanishcharityfoundation.in/volunteer/updates</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -74,7 +74,7 @@
 
   <!-- Testimonials -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/testimonials</loc>
+    <loc>https://hanishcharityfoundation.in/testimonials</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -82,7 +82,7 @@
 
   <!-- Teams -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/teams</loc>
+    <loc>https://hanishcharityfoundation.in/teams</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -90,7 +90,7 @@
 
   <!-- Support Us -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/support-us</loc>
+    <loc>https://hanishcharityfoundation.in/support-us</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -98,7 +98,7 @@
 
   <!-- Events & News -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/events</loc>
+    <loc>https://hanishcharityfoundation.in/events</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -106,25 +106,25 @@
 
   <!-- Gallery, Videos, Achievements & Resources -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/gallery</loc>
+    <loc>https://hanishcharityfoundation.in/gallery</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/youtube</loc>
+    <loc>https://hanishcharityfoundation.in/youtube</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.65</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/achievements</loc>
+    <loc>https://hanishcharityfoundation.in/achievements</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/resources</loc>
+    <loc>https://hanishcharityfoundation.in/resources</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -132,13 +132,13 @@
 
   <!-- FAQ & Contact Us -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/faq</loc>
+    <loc>https://hanishcharityfoundation.in/faq</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/contact</loc>
+    <loc>https://hanishcharityfoundation.in/contact</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -146,25 +146,25 @@
 
   <!-- Policy Pages -->
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about/terms</loc>
+    <loc>https://hanishcharityfoundation.in/about/terms</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about/privacy</loc>
+    <loc>https://hanishcharityfoundation.in/about/privacy</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about/refund</loc>
+    <loc>https://hanishcharityfoundation.in/about/refund</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://haneesh-ngo-nine.vercel.app/about/disclaimer</loc>
+    <loc>https://hanishcharityfoundation.in/about/disclaimer</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

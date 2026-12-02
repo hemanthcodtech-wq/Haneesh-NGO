@@ -14,4 +14,4 @@ Disallow: /coordinator-portal/
 Disallow: /coordinator/login
 
 # Sitemap location
-Sitemap: https://haneesh-ngo-nine.vercel.app/sitemap.xml
+Sitemap: https://hanishcharityfoundation.in/sitemap.xml

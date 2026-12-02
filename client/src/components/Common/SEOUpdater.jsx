@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
 
-const SITE_URL = "https://haneesh-ngo-nine.vercel.app"
+const SITE_URL = "https://hanishcharityfoundation.in"
 const DEFAULT_TITLE = "Hanish Charity Foundation | Humanity First. Compassion Always."
 const DEFAULT_DESC = "Hanish Charity Foundation is a compassionate non-profit organization dedicated to supporting underprivileged families, educating children, providing free meals, and healthcare assistance."
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-community.png`
